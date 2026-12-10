@@ -1,4 +1,5 @@
   - [Three tier application architecture](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2047#how-this-application-works)
   - [CKA-course](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main)
   - [Certificate Authority](https://github.com/SeshadriRC/Kubernetes-Zero-to-Hero/blob/main/Topics/Certificate-authority.md#e-mudhra-incident--summary)
-  - [you need to check pod communication from one to one](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2047#validate-communication-from-frontend-pod)
+  - [OpenSSL](https://github.com/SeshadriRC/Kubernetes-Zero-to-Hero/blob/main/Topics/openssl.md)
+  - [You need to check pod communication from one to one](https://github.com/SeshadriRC/CKA-Certification-Course-2025/tree/main/Day%2047#validate-communication-from-frontend-pod)
