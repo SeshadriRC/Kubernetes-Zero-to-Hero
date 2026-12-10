@@ -1,19 +1,33 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><div><div></div><div><div><p><span><span>OpenSSL</span></span> <span>is </span><span>an </span><span>open-source </span><span>toolkit </span><span>used </span><span>to </span><span>work </span><span>with </span><span><span>SSL/TLS </span><span>certificates, </span><span>encryption, </span><span>decryption, </span><span>and </span><span>secure </span><span>communication</span></span><span>.</span></p><p><span>In </span><span>DevOps, </span><span>we </span><span>commonly </span><span>use </span><span>OpenSSL </span><span>to </span><span>generate </span><span>private </span><span>keys, </span><span>create </span><span>CSRs, </span><span>inspect </span><span>certificates, </span><span>and </span><span>troubleshoot </span><span>SSL/TLS </span><span>issues.</span></p><h2><span>1. </span><span>What </span><span>is </span><span>OpenSSL </span><span>used </span><span>for?</span></h2><div><div>
-Use case | Purpose
--- | --
-Generate private keys | Create cryptographic keys
-Generate CSR | Request an SSL certificate from a CA
-Generate self-signed certificates | Create certificates for testing
-Inspect certificates | Check expiry, issuer, subject, etc.
-Verify certificates | Validate certificate chains
-Test SSL/TLS | Troubleshoot HTTPS connectivity
-Encrypt/decrypt files | Protect sensitive data
 
-</div></div><p><span><span>Interview </span><span>answer:</span></span></p><p><span>"OpenSSL </span><span>is </span><span>an </span><span>open-source </span><span>cryptographic </span><span>toolkit </span><span>used </span><span>to </span><span>generate </span><span>private </span><span>keys, </span><span>create </span><span>CSRs, </span><span>manage </span><span>SSL/TLS </span><span>certificates, </span><span>encrypt </span><span>and </span><span>decrypt </span><span>data, </span><span>and </span><span>troubleshoot </span><span>secure </span><span>communication. </span><span>In </span><span>DevOps, </span><span>I </span><span>use </span><span>it </span><span>to </span><span>generate </span><span>certificates, </span><span>verify </span><span>certificate </span><span>expiry, </span><span>and </span><span>troubleshoot </span><span>HTTPS </span><span>connectivity."</span></p><p><span><span>Important:</span></span> <span>Never </span><span>share </span><span>or </span><span>expose </span><span>your </span><span>private </span><span>key </span><span>(</span><code><span>private.key</span></code><span>). </span><span>Only </span><span>the </span><span>CSR </span><span>and </span><span>public </span><span>certificate </span><span>are </span><span>normally </span><span>shared </span><span>with </span><span>the </span><span>Certificate </span><span>Authority.</span></p></div></div></div></body></html><!--EndFragment-->
-</body>
-</html>OpenSSL is an open-source toolkit used to work with SSL/TLS certificates, encryption, decryption, and secure communication.
+# OpenSSL
+
+OpenSSL is an open-source toolkit used to work with SSL/TLS certificates, encryption, decryption, and secure communication.
+
+In DevOps, we commonly use OpenSSL to generate private keys, create CSRs, inspect certificates, and troubleshoot SSL/TLS issues.
+
+## 1. What is OpenSSL used for?
+
+| Use Case | Purpose |
+|---|---|
+| Generate private keys | Create cryptographic keys |
+| Generate CSR | Request an SSL certificate from a CA |
+| Generate self-signed certificates | Create certificates for testing |
+| Inspect certificates | Check expiry, issuer, subject, etc. |
+| Verify certificates | Validate certificate chains |
+| Test SSL/TLS | Troubleshoot HTTPS connectivity |
+| Encrypt/decrypt files | Protect sensitive data |
+
+## 2. Interview Answer
+
+"OpenSSL is an open-source cryptographic toolkit used to generate private keys, create CSRs, manage SSL/TLS certificates, encrypt and decrypt data, and troubleshoot secure communication.
+
+In DevOps, I use it to generate certificates, verify certificate expiry, and troubleshoot HTTPS connectivity."
+
+## 3. Important Note
+
+**Never share or expose your private key** (`private.key`).
+
+Only the CSR and public certificate are normally shared with the Certificate Authority (CA).
 
 In DevOps, we commonly use OpenSSL to generate private keys, create CSRs, inspect certificates, and troubleshoot SSL/TLS issues.
 
